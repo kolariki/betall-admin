@@ -326,7 +326,7 @@ function ProposalsTab() {
               </div>
               <p className="text-[#eaecef] font-medium">{p.question}</p>
               {p.description && <p className="text-sm text-[#848e9c] mt-1">{p.description}</p>}
-              <p className="text-xs text-[#5e6673] mt-2">por {p.profiles?.username || 'anónimo'} • {new Date(p.created_at).toLocaleDateString()}</p>
+              <p className="text-xs text-[#5e6673] mt-2">por {p.user_email || 'anónimo'} • {new Date(p.created_at).toLocaleDateString()}</p>
             </div>
             {p.status === 'pending' && (
               <div className="flex gap-2 shrink-0">
